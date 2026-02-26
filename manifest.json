@@ -1,0 +1,10 @@
+{
+  "id": "codex-sidebar",
+  "name": "Codex Sidebar",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Run Codex from a sidebar in Obsidian Desktop.",
+  "author": "local",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
